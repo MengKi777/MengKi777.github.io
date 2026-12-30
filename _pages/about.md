@@ -26,8 +26,7 @@ Their expertise in clinical research and translational medicine has been instrum
 
 Research Interests​
 ---
-My research focuses on translational studies of stem cell therapy for liver diseases, with key priorities including:​
-Design, implementation, and data analysis of clinical trials for stem cell-based liver disease treatments​. Mechanistic exploration of stem cell therapeutic effects (e.g., cell differentiation, paracrine regulation) in liver injury models​. Bridging preclinical findings with clinical practice to optimize treatment efficacy for liver-related disorders​.
+My research focuses on translational studies of stem cell therapy for infectious diseases and liver diseases, with key priorities including: Design, implementation, and data analysis of clinical trials for stem cell-based treatments for infectious diseases and liver diseases. Mechanistic exploration of stem cell therapeutic effects (e.g., immunomodulation, paracrine regulation) in infection and liver injury models. Bridging preclinical findings with clinical practice to optimize treatment efficacy for infectious and liver-related disorders. Under the guidance of my supervisor, I have participated in MSC therapy for COVID-19 as well as MSC treatment for autoimmune diseases and liver diseases such as hepatitis B.
 
 Contact & Links
 ---
